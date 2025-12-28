@@ -1,0 +1,35 @@
+# ESP32 Board Configurations
+# Copy the desired BOARD_FQBN to your board.config file
+
+# ESP32 Boards (installed with: make install-boards)
+
+# Generic ESP32 (most common)
+BOARD_FQBN=esp32:esp32:esp32
+
+# ESP32-S2
+BOARD_FQBN=esp32:esp32:esp32s2
+
+# ESP32-S3
+BOARD_FQBN=esp32:esp32:esp32s3
+
+# ESP32-C3
+BOARD_FQBN=esp32:esp32:esp32c3
+
+# ESP32 Dev Module (with specific options)
+BOARD_FQBN=esp32:esp32:esp32:FlashSize=4M,PartitionScheme=default
+
+# ESP32 WROOM-32
+BOARD_FQBN=esp32:esp32:esp32wrover
+
+# NodeMCU-32S
+BOARD_FQBN=esp32:esp32:nodemcu-32s
+
+# DOIT ESP32 DevKit V1
+BOARD_FQBN=esp32:esp32:esp32doit-devkit-v1
+
+# Adafruit Feather ESP32
+BOARD_FQBN=esp32:esp32:featheresp32
+
+# To find your specific board, run:
+# arduino-cli board listall | grep -i esp32
+

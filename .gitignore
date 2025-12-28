@@ -1,0 +1,28 @@
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+*.bin
+
+# Arduino CLI
+.arduino/
+
+# Local configuration (user-specific)
+board.config
+secrets.h
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.old
+
